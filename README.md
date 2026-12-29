@@ -13,7 +13,7 @@ This project proposes a **human-centric, low-cost IoT microclimate warning syste
 
 > Dear Uraki–Takahashi Lab and AIx{} Team,
 >
-> My name is Muhammad Haikal Arya Pratama, a 5th-semester Computer Engineering Technology (TRK) student at Politeknik Negeri Samarinda, Indonesia. I am writing to apply for the Future Creation Project.
+> My name is Muhammad Haikal Arya Pratama, a Computer Engineering Technology (TRK) student at Politeknik Negeri Samarinda, Indonesia. I am writing to apply for the Future Creation Project.
 >
 > With hands-on experience in embedded systems (ESP32, LoRa), full-stack web/mobile development, and applied AI, I hold three registered Intellectual Property Rights (HKI) in IoT monitoring and software systems. I am eager to learn from Japan's disaster-preparedness culture and collaborate globally through this program.
 >
